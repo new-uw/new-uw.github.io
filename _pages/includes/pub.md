@@ -17,6 +17,8 @@
 
 - ``JCST 2025`` Jiankuo Dong, **Wen Wu (学生第一)**, Sheng Lu, Letian Sha, Fangyu Zheng, Fu Xiao and Huaqun Wang. “[HI-SM3: High-Performance Implementation of SM3 Hash Function on Heterogeneous GPUs](https://jcst.ict.ac.cn/article/doi/10.1007/s11390-025-4285-7)," Journal of Computer Science and Technology (JCST). DOI: 10.1007/s11390-025-4285-7. (CCF B类)
 
+
+<!--
 ## 📝 Patent list
 
 | 授权日期   | 专利名称                                    | 授权号       | 排名 |
@@ -26,7 +28,7 @@
 | 2024.05.17 | 一种基于浮点数计算能力加速SM2国密算法的方法 | CN117908835B | 1/5  |
 
 
-<!--
+
 ## 📝 Paper Detail
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TII 2025</div><img src='images/HAETAE.png' alt="sym" width="100%"></div></div>
